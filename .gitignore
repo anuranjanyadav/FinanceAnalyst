@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+
+# Secrets & local config
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# Model artifacts / large files
+*.zip
+*.safetensors
